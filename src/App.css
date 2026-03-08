@@ -1,0 +1,315 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#eef2f7;
+}
+
+/* MAIN CONTAINER */
+
+.viewer-container{
+    min-height:100vh;
+    animation:fadeIn 0.7s ease;
+}
+
+/* NAVBAR */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:linear-gradient(135deg,#4f46e5,#6366f1);
+    box-shadow:0 4px 15px rgba(0,0,0,0.08);
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+
+.logo-container{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo-badge{
+    background:linear-gradient(135deg,#4f46e5,#6366f1);
+    color:white;
+    padding:7px 12px;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.navbar h1{
+    font-size:18px;
+    color:#ffffff;
+}
+
+/* SEARCH BAR */
+
+.search-input{
+    padding:10px 18px;
+    border-radius:30px;
+    border:1px solid #e2e8f0;
+    outline:none;
+    width:260px;
+    transition:0.3s;
+}
+
+.search-input:focus{
+    border-color:#6366f1;
+    box-shadow:0 0 0 3px rgba(99,102,241,0.15);
+}
+
+/* LAYOUT */
+
+.layout-wrapper{
+    display:flex;
+    gap:20px;
+    padding:25px 40px;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:260px;
+}
+
+.sidebar-card{
+    background:#fff;
+    border-radius:16px;
+    padding:18px;
+    box-shadow:
+    8px 8px 16px rgba(0,0,0,0.05), -8px -8px 16px rgba(255,255,255,0.8);
+    animation:slideLeft 0.5s ease;
+}
+
+.sidebar-header{
+    display:flex;
+    justify-content:space-between;
+    font-weight:600;
+    margin-bottom:12px;
+    color:#334155;
+}
+
+/* STUDENT LIST */
+
+.student-list{  
+    list-style:none;
+    max-height:520px;
+    overflow-y:auto;
+}
+
+.student-item{
+    padding:12px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:all 0.25s ease;
+    margin-bottom:6px;
+}
+
+.student-item:hover{
+    background:#f1f5f9;
+    transform:scale(1.02);
+}
+
+.student-item.active{
+    background:linear-gradient(135deg,#6366f1,#4f46e5);
+    color:white;
+}
+
+/* MAIN CONTENT */
+
+.main-content{
+    flex:1;
+    animation:fadeUp 0.6s ease;
+}
+
+/* PROFILE HEADER */
+
+.profile-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.profile-header h2{
+    font-size:28px;
+    color:#1e293b;
+}
+
+/* FILTER BUTTONS */
+
+.filter-pill-box{
+    display:flex;
+    gap:10px;
+}
+
+.filter-btn{
+    border:none;
+    padding:8px 16px;
+    border-radius:20px;
+    background:#e2e8f0;
+    cursor:pointer;
+    font-size:13px;
+    transition:0.3s;
+}
+
+.filter-btn:hover{
+    transform:translateY(-2px);
+}
+
+.filter-btn.active{
+    background:linear-gradient(135deg,#6366f1,#4f46e5);
+    color:white;
+}
+
+/* SEMESTER CARD */
+
+.semester-card{
+    background:white;
+    padding:22px;
+    border-radius:16px;
+    margin-bottom:22px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.semester-card:hover{
+    transform:translateY(-5px);
+}
+
+/* HEADER */
+
+.semester-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.gwa-badge{
+    background:#4f46e5;
+    color:white;    
+    padding:6px 14px;
+    border-radius:20px;
+    font-weight:500;
+    font-size:13px;
+}
+
+/* TABLE */
+
+.grade-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.th{
+    font-size:12px;
+    color:#64748b;
+    text-align:left;
+    padding:10px;
+    border-bottom:1px solid #e2e8f0;
+}
+
+.td{
+    padding:12px;
+    font-size:14px;
+    border-bottom:1px solid #f1f5f9;
+}
+
+.grade-table tbody tr{
+    transition:0.2s;
+}
+
+.grade-table tbody tr:hover{
+    background:#f8fafc;
+    transform:scale(1.01);
+}
+
+/* STATUS */
+
+.status-badge{
+    padding:5px 12px;
+    border-radius:20px;
+    font-size:12px;
+    font-weight:600;
+}
+
+.passed{
+    background:#dcfce7;
+    color:#166534;
+}
+
+.failed{
+    background:#fee2e2;
+    color:#991b1b;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes slideLeft{
+    from{
+        opacity:0;
+        transform:translateX(-30px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+/* SCROLLBAR */
+
+.student-list::-webkit-scrollbar{
+    width:6px;
+}
+
+.student-list::-webkit-scrollbar-thumb{
+    background:#cbd5f5;
+    border-radius:10px;
+}
+
+
+
+@media (max-width:900px){
+    .layout-wrapper{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+    }
+
+    .search-input{
+        width:160px;
+    }
+
+}

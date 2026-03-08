@@ -1,0 +1,17 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #f3f4f6; /* Soft gray background */
+  color: #1f2937;
+}
+
+body {
+  margin: 0;
+  display: block; /* Overrides Vite's default centering */
+  min-width: 320px;
+  min-height: 100vh;
+}
